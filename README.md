@@ -22,7 +22,7 @@
 
 ```js
 const tharushi = {
-  role: "Software Engineering Student & Developer",
+  role: "Computer Science Student & Developer",
   location: "Sri Lanka 🇱🇰",
   currentlyWorkingOn: "Fab-Flow (fabflow.net) 💼",
   currentlyLearning: ["React", "System Design", "AI / Machine Learning"],
