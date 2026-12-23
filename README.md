@@ -180,18 +180,6 @@ A classic snake game that sharpens **JavaScript logic**, keyboard input handling
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Tharushi-git&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" alt="Trophies" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tharushi-git&bg_color=0d1117&color=a855f7&line=ec4899&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="100%"/>
-
 </div>
 
 ---
